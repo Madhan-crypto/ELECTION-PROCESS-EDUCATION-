@@ -1,8 +1,6 @@
-# ELECTION PROCESS EDUCATION 🏛️
+# Election Process Education 🏛️🧑🏼‍🔧
+
 > A comprehensive, open-source educational toolkit designed to demystify the election process. This repository provides structured guides, visual aids, and interactive resources to help citizens understand voter registration, ballot mechanics, and the importance of civic participation.
-
-# Election Process Education 🗳️
-
 Welcome to the **Election Process Education** repository. This project is dedicated to providing clear, non-partisan, and accessible information about how elections work. Our goal is to empower voters with knowledge and increase civic engagement through transparency.
 
 ## 📌 Project Overview
